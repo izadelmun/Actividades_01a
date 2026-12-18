@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Nota nominal JavaScript</title>
+    <h1>Actividad 04 - Nota Nominal JavaScript</h1>
+</head>
+<body>
+    <a href="index.html">Volver a la página de inicio</a>
+    <script>
+        var nota = parseInt(prompt("Introduce una nota: "));
+        if (nota < 5)
+        {
+            alert("Has Suspendido!");
+        }
+        else if (nota >= 5 && nota < 6)
+        {
+            alert("Has sacado un Aprobado!");
+        }
+        else if (nota >= 6 && nota < 7)
+        {
+            alert("Has sacado un Bien!");
+        }
+        else if (nota >= 7 && nota < 9)
+        {
+            alert("Has sacado un Notable!");
+        }
+        else 
+        {
+            alert("Has sacado un Sobresaliente!");
+        }
+    </script>
+</body>
+</html>

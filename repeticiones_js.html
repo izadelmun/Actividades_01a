@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Repeticiones JavaScript</title>
+    <h1>Actividad 05 - Repeticiones JavaScript</h1>
+</head>
+<body>
+    <a href="index.html">Volver a la página de inicio</a>
+    <script>
+        var numero1 = parseInt(prompt("Introduce el primer número: "));
+        var numero2 = parseInt(prompt("Introduce el segundo número: "));
+
+        if (numero1 < numero2)
+        {
+            for (var i = numero1; i <= numero2; i++)
+            {
+                alert(i);
+            }
+        }
+        else
+        {
+            for (var i = numero1; i >= numero2; i--)
+            {
+                alert(i);
+            }
+        }
+    </script>
+</body>
+</html>

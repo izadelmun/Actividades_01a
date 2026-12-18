@@ -3,38 +3,53 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mis actividades de JavaScript</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
-
 <body>
+    <main class="contenedor">
+        <header class="cabecera">
+            <p class="etiqueta">DAW · DESARROLLO WEB</p>
+            <h1>Mis actividades de JavaScript</h1>
+            <p class="subtitulo">Entrega 01a</p>
+        </header>
 
-    <header>
-        <h1>Mis actividades de JavaScript</h1>
-        <p>Ejercicios 01a</p>
-    </header>
+        <section class="actividades" aria-label="Actividades">
+            <a class="tarjeta" href="saludo_js.html">
+                <span class="numero">Actividad 01</span>
+                <span class="archivo">saludo_js.html</span>
+                <span class="estado">Completada</span>
+            </a>
 
-    <main>
-        <h2>Mis ejercicios</h2>
+            <a class="tarjeta" href="operaciones_js.html">
+                <span class="numero">Actividad 02</span>
+                <span class="archivo">operaciones_js.html</span>
+                <span class="estado">Completada</span>
+            </a>
 
-        <div class="actividades">
+            <a class="tarjeta" href="notaBasica_js.html">
+                <span class="numero">Actividad 03</span>
+                <span class="archivo">notaBasica_js.html</span>
+                <span class="estado">Completada</span>
+            </a>
 
-            <div class="tarjeta">
-                <h3>Actividad 01</h3>
-                <a href="saludo_js.html">saludo.js</a>
+            <div class="tarjeta pendiente" aria-disabled="true">
+                <span class="numero">Actividad 04</span>
+                <span class="archivo">notaNominal_js.html</span>
+                <span class="estado">Pendiente</span>
             </div>
 
-            <div class="tarjeta">
-                <h3>Actividad 02</h3>
-                <a href="operaciones_js.html">operaciones_js</a>
+            <div class="tarjeta pendiente" aria-disabled="true">
+                <span class="numero">Actividad 05</span>
+                <span class="archivo">repeticiones_js.html</span>
+                <span class="estado">Pendiente</span>
             </div>
+        </section>
 
-        </div>
+        <footer>
+            <p>Prácticas de JavaScript</p>
+        </footer>
     </main>
-
-    <footer>
-        <p>Actividades JavaScript - Izan de la Torre</p>
-    </footer>
-
 </body>
 </html>
